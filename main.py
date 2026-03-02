@@ -69,3 +69,4 @@ async def eliminar_libro(libro_id: int):
             return {"mensaje": "Libro eliminado exitosamente"}
     return {"mensaje": "Libro no encontrado"}
 
+#probar ruleset
